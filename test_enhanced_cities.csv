@@ -1,0 +1,31 @@
+city_id,city_name,station_name,latitude,longitude,country
+1,Berlin,Berlin Central Station,52.5200,13.4050,Germany
+2,Berlin,Berlin Airport,52.3625,13.5007,Germany
+3,Paris,Paris Gare du Nord,48.8808,2.3556,France
+4,Paris,Paris Charles de Gaulle Airport,49.0097,2.5479,France
+5,Amsterdam,Amsterdam Central,52.3792,4.9003,Netherlands
+6,Amsterdam,Amsterdam Airport Schiphol,52.3105,4.7683,Netherlands
+7,Munich,Munich Central Station,48.1408,11.5555,Germany
+8,Munich,Munich Airport,48.3538,11.7861,Germany
+9,Rome,Rome Termini,41.9028,12.4964,Italy
+10,Rome,Rome Fiumicino Airport,41.8003,12.2389,Italy
+11,München,Munich Hauptbahnhof,48.1408,11.5555,Germany
+12,München,Munich Airport Terminal,48.3538,11.7861,Germany
+13,New York,NYC Port Authority,40.7589,-73.9851,USA
+14,New York,JFK Airport,40.6413,-73.7781,USA
+15,Los Angeles,LA Union Station,34.0556,-118.2344,USA
+16,Los Angeles,LAX Airport,33.9425,-118.4081,USA
+17,San Francisco,SF Caltrain Station,37.7749,-122.4194,USA
+18,San Francisco,SFO Airport,37.6213,-122.3790,USA
+19,Washington,Washington Union Station,38.8977,-77.0065,USA
+20,Washington,DCA Airport,38.8512,-77.0402,USA
+21,Brussels,Brussels Central,50.8503,4.3517,Belgium
+22,Brussels,Brussels Airport,50.9014,4.4844,Belgium
+23,Cologne,Cologne Central,50.9375,6.9603,Germany
+24,Cologne,Cologne Airport,50.8659,7.1427,Germany
+25,Frankfurt,Frankfurt Central,50.1109,8.6821,Germany
+26,Frankfurt,Frankfurt Airport,50.0379,8.5622,Germany
+27,Vienna,Vienna Central,48.2082,16.3738,Austria
+28,Vienna,Vienna Airport,48.1103,16.5697,Austria
+29,Prague,Prague Central,50.0755,14.4378,Czech Republic
+30,Prague,Prague Airport,50.1008,14.2638,Czech Republic
